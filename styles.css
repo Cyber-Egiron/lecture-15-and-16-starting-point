@@ -137,7 +137,7 @@ input[aria-invalid="true"] {
 }
 
 #greeting.has-name {
-  background: #lightblue;
+  background: lightblue;
   border-color: #006e60;
 }
 
